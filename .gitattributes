@@ -1,0 +1,3 @@
+* text=auto eol=lf
+/cup3_public/contract.py -text
+/docs/SCORING.md -text
